@@ -1,0 +1,7 @@
+name = "fitai-ai-proxy"
+main = "index.js"
+compatibility_date = "2026-12-01"
+
+[vars]
+ALLOWED_ORIGIN = "https://YOUR-SITE.pages.dev"
+# For custom OpenAI-compatible provider, set CUSTOM_OPENAI_ENDPOINT here
